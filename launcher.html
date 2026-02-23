@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>BLITZ Chat Launcher</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            background-color: #2F3136; /* Cor escura base do seu app */
+        }
+        iframe {
+            border: none;
+            width: 100vw;
+            height: 100vh;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe src="https://raw.githack.com/joaorqqq/Blitz-Chat/main/index.html" id="appFrame"></iframe>
+
+    <script>
+        // Dica: Usei o 'raw.githack.com' pois o link 'raw.githubusercontent' 
+        // às vezes o navegador bloqueia por causa do Content-Type (ele acha que é só texto).
+        // O Githack serve o arquivo como HTML real.
+    </script>
+</body>
+</html>
